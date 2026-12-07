@@ -15,7 +15,7 @@ tests = [
     (" FILE ", "FILE"),
     ("FIL", None),
     ("", None),
-    ("ZZZ", None),
+    ("kvak", None),
 ]
 
 print("=== Проверка точного поиска ===")
